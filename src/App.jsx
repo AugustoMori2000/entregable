@@ -5,7 +5,7 @@ import Carrito from "./pages/Carrito";
 import Checkout from "./pages/Checkout";
 import Confirmacion from "./pages/Confirmacion";
 import { CartProvider } from "./context/CartContext";
-import "./style.css";
+import "./styles.css";
 
 const App = () => {
   return (

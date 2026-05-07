@@ -1,0 +1,235 @@
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+/* ===== HERO ===== */
+.hero {
+  width: 100%;
+  background: linear-gradient(135deg, #0f62fe, #4589ff);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* ===== FILTROS ===== */
+.filters {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+  flex: 1;
+  min-width: 250px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 15px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #0f62fe;
+}
+
+/* ===== GRID PRODUCTOS ===== */
+.grid-products {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding-bottom: 40px;
+}
+
+/* ===== LOADER ===== */
+.loader {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* ===== CARRITO ===== */
+.cart-page {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.cart-page h2 {
+  margin-bottom: 20px;
+}
+
+.cart-item {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-item h3 {
+  margin-bottom: 10px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.quantity button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  background: #0f62fe;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.quantity span {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.delete {
+  background: crimson;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.cart-total {
+  margin-top: 30px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: right;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+/* ===== BOTONES ===== */
+.btn-primary {
+  display: inline-block;
+  margin-top: 15px;
+  background: #0f62fe;
+  color: white;
+  text-decoration: none;
+  padding: 14px 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: #0043ce;
+}
+
+/* ===== CARRITO VACÍO ===== */
+.empty-cart {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-cart h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== CONFIRMACIÓN ===== */
+.confirmation {
+  width: 90%;
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.confirmation h1 {
+  color: #0f62fe;
+  margin-bottom: 30px;
+}
+
+.ticket {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.ticket h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.ticket p {
+  margin-bottom: 10px;
+}
+
+.ticket h3 {
+  margin-top: 20px;
+  color: #0f62fe;
+  text-align: right;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .quantity {
+    margin-left: 0;
+  }
+
+  .cart-total {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
