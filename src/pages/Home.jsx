@@ -43,7 +43,7 @@ const Home = () => {
     <main>
       <section className="hero">
         <div>
-          <h1>Nova Salud</h1>
+          <h1>Ferreteria Mori</h1>
           <p>Sistema de ventas para productos de botica, rápido y sencillo.</p>
         </div>
       </section>
